@@ -10,3 +10,5 @@
 - **Unity:** the first time, the app may install Unity's command-line tool. Unity may also ask you to sign
   in through Settings.
 - **The app isn't code-signed yet,** so Windows shows a warning on first run (see the README).
+- **Without a Claude advisor, you OK each command yourself.** The app checks every command the agents want to run. With your Claude (or a free cloud advisor, Settings → Advisor) connected, the advisor answers in a second or two; with none connected, the card waits for you. Expect a few per project.
+- **First-time setup was tested on Linux; on Windows it was tested on an existing install.** If "Set up everything" stalls or a download shows no progress, please report it.
