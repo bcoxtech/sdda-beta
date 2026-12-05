@@ -1,0 +1,41 @@
+name: Bug
+description: Something didn't work, or did something unexpected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing! Everything here is **public**: please don't paste passwords, keys, private file paths or personal details. Check logs and screenshots before attaching them.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → About
+      placeholder: "0.1.114"
+    validations:
+      required: true
+  - type: input
+    id: pc
+    attributes:
+      label: Windows version and graphics card
+      placeholder: "Windows 11 24H2, RTX 4070 12 GB"
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask for or do?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or log lines (optional, checked for private details)
