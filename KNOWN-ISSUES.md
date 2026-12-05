@@ -1,0 +1,12 @@
+# Known issues (beta 1)
+
+- **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
+  version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
+  the date. Ask again after it.
+- **History → Restore is switched off on Windows** for now. Project history is still saved.
+- **The first model download is large** (several GB) and can take a while on a slow connection.
+- **Low graphics memory:** on a 16 GB card with many other apps open, the model may start with a smaller
+  context. This hasn't been fully tested yet; tell us what you see.
+- **Unity:** the first time, the app may install Unity's command-line tool. Unity may also ask you to sign
+  in through Settings.
+- **The app isn't code-signed yet,** so Windows shows a warning on first run (see the README).
