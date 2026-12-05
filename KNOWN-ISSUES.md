@@ -12,3 +12,5 @@
 - **The app isn't code-signed yet,** so Windows shows a warning on first run (see the README).
 - **Without a Claude advisor, you OK each command yourself.** The app checks every command the agents want to run. With your Claude (or a free cloud advisor, Settings → Advisor) connected, the advisor answers in a second or two; with none connected, the card waits for you. Expect a few per project.
 - **First-time setup was tested on Linux; on Windows it was tested on an existing install.** If "Set up everything" stalls or a download shows no progress, please report it.
+- **32 GB PCs fill their RAM while the default model works** (on 12–16 GB graphics cards). It keeps running at full speed, but big programs open at the same time (game engines, editors) can slow down. Close what you don't need while the agents work. A lighter model option is coming in the next beta update.
+- **Preview** opens a web project's built page; if it says "Build it first", ask the lead in the chat to build the project, then press Preview again.
