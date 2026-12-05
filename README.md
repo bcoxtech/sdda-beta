@@ -10,8 +10,8 @@ helping test it.
 ## What you need
 
 - Windows 10 or 11, 64-bit
-- An NVIDIA graphics card with 4 GB or more of video memory (16 GB is best) and a recent driver (CUDA 12.4 or later)
-- 8 GB of RAM (32 GB is best) and about 40 GB of free disk space
+- An NVIDIA graphics card with 4 GB or more of video memory (12–16 GB is best) and a recent driver (CUDA 12.4 or later)
+- 8 GB of RAM (24 GB or more is best: the default model on 12–16 GB cards runs at full speed from 24 GB) and about 60 GB of free disk space
 - Optional: a Claude subscription to use as the "advisor", or a free advisor you connect in Settings
 
 ## Install
@@ -24,7 +24,7 @@ helping test it.
 4. Run the exe. The beta isn't code-signed yet, so Windows may show **"Windows protected your PC"**.
    Click **More info**, then **Run anyway**. Only do this for a file whose hash you checked.
 5. Setup (the ⚙ in the sidebar) checks your PC, installs the AI model that fits your graphics card, and
-   tests it. This downloads several GB the first time.
+   tests it. The first time this downloads the model, up to about 36 GB, which can take a while.
 
 **To update:** download the new exe and run it. Your projects and settings stay where they are.
 
