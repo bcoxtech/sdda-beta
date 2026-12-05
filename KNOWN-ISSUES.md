@@ -14,3 +14,4 @@
 - **First-time setup was tested on Linux; on Windows it was tested on an existing install.** If "Set up everything" stalls or a download shows no progress, please report it.
 - **32 GB PCs fill their RAM while the default model works** (on 12–16 GB graphics cards). It keeps running at full speed, but big programs open at the same time (game engines, editors) can slow down. Close what you don't need while the agents work. A lighter model option is coming in the next beta update.
 - **Preview** opens a web project's built page; if it says "Build it first", ask the lead in the chat to build the project, then press Preview again.
+- A project can stay marked "busy" in the project list for a while after the agents finish. The chat shows the real state; reopening the project clears it.
