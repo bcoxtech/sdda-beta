@@ -11,7 +11,7 @@ body:
     attributes:
       label: App version
       description: shown at the bottom of the sidebar, or Settings → Advanced → About
-      placeholder: "0.1.119"
+      placeholder: "0.1.120"
     validations:
       required: true
   - type: input
