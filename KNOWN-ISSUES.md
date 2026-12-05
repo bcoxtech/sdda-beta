@@ -4,7 +4,7 @@
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
   the date. Ask again after it.
 - **History → Restore is switched off on Windows** for now. Project history is still saved.
-- **The first model download is large** (several GB) and can take a while on a slow connection.
+- **The first model download is large** (up to about 36 GB) and can take a while on a slow connection.
 - **Low graphics memory:** on a 16 GB card with many other apps open, the model may start with a smaller
   context. This hasn't been fully tested yet; tell us what you see.
 - **Unity:** the first time, the app may install Unity's command-line tool. Unity may also ask you to sign
