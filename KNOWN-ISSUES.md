@@ -1,4 +1,4 @@
-# Known issues (beta 1)
+# Known issues (beta 2)
 
 - **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
@@ -12,6 +12,7 @@
 - **The app isn't code-signed yet,** so Windows shows a warning on first run (see the README).
 - **Without a Claude advisor, you OK each command yourself.** The app checks every command the agents want to run. With your Claude (or a free cloud advisor, Settings → Advisor) connected, the advisor answers in a second or two; with none connected, the card waits for you. Expect a few per project.
 - **First-time setup was tested on Linux; on Windows it was tested on an existing install.** If "Set up everything" stalls or a download shows no progress, please report it.
-- **32 GB PCs fill their RAM while the default model works** (on 12–16 GB graphics cards). It keeps running at full speed, but big programs open at the same time (game engines, editors) can slow down. Close what you don't need while the agents work. A lighter model option is coming in the next beta update.
+- **RAM use of the default model:** Auto loads it the lighter way, which keeps several GB of RAM free on 32 GB PCs with 16 GB graphics cards. On 12 GB cards (more of the model sits in RAM) and on 16–24 GB PCs this hasn't been measured yet; tell us how much RAM is free while the agents work.
+- **Fast loading (Advanced) is experimental.** It reads long prompts about twice as fast but reserves about 28 GB of Windows' memory, and Windows may grow its page file. If your PC slows down, set Loading back to Auto and restart the model.
 - **Preview** opens a web project's built page; if it says "Build it first", ask the lead in the chat to build the project, then press Preview again.
 - A project can stay marked "busy" in the project list for a while after the agents finish. The chat shows the real state; reopening the project clears it.
