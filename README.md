@@ -55,6 +55,7 @@ See [KNOWN-ISSUES.md](KNOWN-ISSUES.md).
 
 ## Terms
 
-This is an evaluation beta, provided as-is with no warranty. All rights reserved. You may install and use
-it to test it and give feedback, but don't redistribute it. Third-party components keep their own
-licences; see the list that ships with the app.
+This beta is not open source. You may install and use the copy you were given (what you make with it
+is yours), but don't copy, share or redistribute it. It's provided as-is with no warranty. The full
+terms are in [LICENSE](LICENSE). Third-party components keep their own licences; see
+THIRD-PARTY-LICENSES.txt in each release.

@@ -1,0 +1,28 @@
+Self-Deployed Dev Agent: beta licence
+
+Copyright (c) 2026 Brennan Cox. All rights reserved.
+
+The Self-Deployed Dev Agent software, its builds and the files in this repository (together, "the
+Software") belong to Brennan Cox.
+
+1. What you may do. If you received the Software from Brennan Cox, directly or through this repository
+   as a member of the beta test group, you may install it on your own computers and use it, including
+   to make your own projects. What you make with it is yours.
+
+2. What you may not do. You may not:
+   - copy, share, upload, sell or otherwise distribute the Software, or any part of it, to anyone else;
+   - modify, decompile, reverse engineer or make works based on the Software, except where the law
+     allows this regardless of this licence;
+   - remove or change this licence or any copyright notice.
+   To give someone else access, point them to Brennan Cox instead.
+
+3. Third-party components. The Software includes components from other people under their own
+   licences (listed in THIRD-PARTY-LICENSES.txt, shipped with each release and shown in Settings →
+   About). Those licences apply to those components, and nothing here limits the rights they give you.
+
+4. Ending. Your permission ends if you break these terms, or when Brennan Cox tells you it has
+   ended. When it ends, stop using the Software and delete your copies.
+
+5. No warranty. The Software is a test version, provided "as is", without warranty of any kind. To
+   the extent the law allows, Brennan Cox is not liable for any damage or loss from using it,
+   including lost data. Keep backups of anything important.
