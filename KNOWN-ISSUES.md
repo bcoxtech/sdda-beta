@@ -1,4 +1,4 @@
-# Known issues (beta 3)
+# Known issues (beta 5)
 
 - **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
@@ -16,4 +16,10 @@
 - **New picture models:** the first picture with Ming-Image asks to download about 19 GB (you can pick the lighter Z-Image, about 12 GB, instead).
 - **Fast loading (Advanced) is experimental.** It reads long prompts about twice as fast but reserves about 28 GB of Windows' memory, and Windows may grow its page file. If your PC slows down, set Loading back to Auto and restart the model.
 - **Preview** opens a web project's built page; if it says "Build it first", ask the lead in the chat to build the project, then press Preview again.
-- A project can stay marked "busy" in the project list for a while after the agents finish. The chat shows the real state; reopening the project clears it.
+- **Picture edits need Ming-Image.** Edits like "make the door red" only work with Ming-Image (about 19 GB, asked
+  first). Without it, the other picture models can add things but may not change colours; the lead stops after two tries.
+- **Pictures to 3D** asks you to accept the DINOv3 licence and download about 9 GB the first time. Nothing happens until you answer.
+- **Blender:** joining parts into one object can lose one part's colour. The agents usually notice and keep the parts separate.
+- **Agents page:** the up arrow on the first model and the down arrow on the last aren't greyed out yet (they do nothing).
+- **Low RAM after picture tools:** on 32 GB PCs with other apps open, reloading the model after a picture or 3D tool
+  can leave very little RAM free. It has worked in testing; if your PC slows down, close other apps or lend the graphics card instead.
