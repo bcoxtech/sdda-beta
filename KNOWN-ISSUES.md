@@ -1,4 +1,4 @@
-# Known issues (beta 7)
+# Known issues (beta 8)
 
 - **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
@@ -19,7 +19,7 @@
 - **Picture edits need Ming-Image.** Edits like "make the door red" only work with Ming-Image (about 19 GB, asked
   first). Without it, the other picture models can add things but may not change colours; the lead stops after two tries.
 - **Pictures to 3D** asks you to accept the DINOv3 licence and download about 9 GB the first time. Nothing happens until you answer.
-  Each 3D model takes a while: about 5–6 minutes on a 16 GB RTX 5080 and 9–10 minutes on a 12 GB card (longer the first time). We're working on making it faster.
+  Each 3D model takes about 2–3 minutes on a 16 GB RTX 5080 and 3–4 minutes on a 12 GB card (plus the download the first time). The fast mode (Pixal3D) downloads about 7.5 GB the first time it's used, without asking again.
 - **Low RAM after picture tools:** on 32 GB PCs with other apps open, reloading the model after a picture or 3D tool
   can leave very little RAM free. It has worked in testing; if your PC slows down, close other apps or lend the graphics card instead.
 - **Your own servers with your own certificate:** a server whose certificate comes from your own CA works once that
