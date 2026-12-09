@@ -1,4 +1,4 @@
-# Known issues (beta 9)
+# Known issues (beta 10)
 
 - **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
