@@ -1,4 +1,4 @@
-# Known issues (beta 10)
+# Known issues (beta 11)
 
 - **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
@@ -27,3 +27,4 @@
   certificate (for example a Tailscale https name) work right away.
 - **Privacy filter (Standard):** some commands are checked twice, once by the cloud judge on a copy with details hidden and
   once by this PC's model. If neither copy can be checked, the agent gets the command back and rewrites it; you're not asked.
+- **Pictures the agents open aren't masked.** Text sent to a cloud AI has personal details hidden, but a picture of that text (e.g. a screenshot) is only redrawn without photo details. This is the same as the `look` tool. Use a Private project for anything sensitive.
