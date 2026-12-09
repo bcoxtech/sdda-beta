@@ -1,4 +1,4 @@
-# Known issues (beta 5)
+# Known issues (beta 6)
 
 - **Desktop apps (Tauri) can't be built until 16 December 2026.** A library they need has only one usable
   version, and it's too new for the app's 14-day safety rule. The agents build the web version and tell you
@@ -19,7 +19,10 @@
 - **Picture edits need Ming-Image.** Edits like "make the door red" only work with Ming-Image (about 19 GB, asked
   first). Without it, the other picture models can add things but may not change colours; the lead stops after two tries.
 - **Pictures to 3D** asks you to accept the DINOv3 licence and download about 9 GB the first time. Nothing happens until you answer.
-- **Blender:** joining parts into one object can lose one part's colour. The agents usually notice and keep the parts separate.
-- **Agents page:** the up arrow on the first model and the down arrow on the last aren't greyed out yet (they do nothing).
 - **Low RAM after picture tools:** on 32 GB PCs with other apps open, reloading the model after a picture or 3D tool
   can leave very little RAM free. It has worked in testing; if your PC slows down, close other apps or lend the graphics card instead.
+- **Your own servers with your own certificate:** a server whose certificate comes from your own CA works once that
+  CA is in the Windows certificate store. Restart the app after adding the CA. Servers with a normal public
+  certificate (for example a Tailscale https name) work right away.
+- **Privacy filter (Standard):** some commands are checked twice, once by the cloud judge on a copy with details hidden and
+  once by this PC's model. If neither copy can be checked, the agent gets the command back and rewrites it; you're not asked.
